@@ -16,17 +16,9 @@ from PyQt5.QtWidgets import *
 from PyQt5.QtCore import *
 from PyQt5.QtGui import *
 from PyQt5 import QtGui
-#from PyQt5.QtWidgets import QInputDialog
 
 from matplotlib.backends.backend_qt5agg import FigureCanvasQTAgg as FigureCanvas
 from matplotlib.figure import Figure
-
-'''
-# MIT Dark Style
-import qdarkstyle
-from qdarkstyle import load_stylesheet, DarkPalette
-from qdarkstyle.light.palette import LightPalette
-'''
 
 geckoappversion = "Z+P2"
 SERVER_IP = "0.0.0.0"
@@ -402,8 +394,7 @@ class MainWindow(QMainWindow):
 
     def set_vertical(self):
         self.setMinimumWidth(430)
-        self.setMinimumHeight(290)
-        #self.rebuild_layout("vertical")
+        self.setMinimumHeight(290)        
         self.panel_orientation="vertical"
         self.rebuild_layout()
 
