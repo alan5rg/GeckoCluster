@@ -450,10 +450,10 @@ class MainWindow(QMainWindow):
         # Restar 3 horas a la hora UTC actual
         now = (datetime.utcnow() - timedelta(hours=3)).strftime("%H:%M:%S")
 
-        text=f"""       Hora: {now} >>> [ Systemas Conectados: {len(self.panels)} ]
+        text=f"""       Hora: {now} >>> [ Sistemas Conectados: {len(self.panels)} ]
         
       Último reporte:
-        # Nombre: {msg.get("minero")}
+        # System: {msg.get("minero")}
         # IP: {msg.get("ip")}
         # Temp: {msg.get("temp")} °C"""
 
