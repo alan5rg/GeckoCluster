@@ -537,7 +537,7 @@ while true; do
 
     # JSON payload
     JSON=$(printf '{"minero":"%s","hostname":"%s","ip":"%s","mac":"%s","temp":"%s","load":"%s","uptime":"%s","ts_iso":"%s"}' \
-        "$MINERO_NAME" "$HOST" "$IP" "$MAC" "$TEMP" "$LOAD" "$UPTIME" "$TS")
+        "$COMPUTER_NAME" "$HOST" "$IP" "$MAC" "$TEMP" "$LOAD" "$UPTIME" "$TS")
 
     # Enviar por UDP
     echo "$JSON" | nc -u -w1 $SERVER_IP $SERVER_PORT
